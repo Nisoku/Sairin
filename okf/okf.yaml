@@ -1,0 +1,170 @@
+okf_version: 1.0.0
+bundle:
+  name: sairin
+  title: Sairin
+  description: ""
+  url: "https://nisoku.org/Sairin/"
+  generated_by: "@docmd/plugin-okf"
+  generated_at: "2026-12-13T10:01:59.308Z"
+  default_type: concept
+stats:
+  concepts: 17
+  by_type:
+    api: 8
+    concept: 9
+  locales: 
+  versions: 
+concepts:
+  - id: api-async
+    type: api
+    title: "Async API"
+    description: "Async patterns for Sairin"
+    path: /api/async/
+    file: concepts/api-async.md
+    locale: ""
+    version: ""
+    tags: 
+  - id: api-context
+    type: api
+    title: "Context API"
+    description: "Context system for Sairin"
+    path: /api/context/
+    file: concepts/api-context.md
+    locale: ""
+    version: ""
+    tags: 
+  - id: api-debug
+    type: api
+    title: "Debug API"
+    description: "Debugging and introspection for Sairin"
+    path: /api/debug/
+    file: concepts/api-debug.md
+    locale: ""
+    version: ""
+    tags: 
+  - id: api-dom
+    type: api
+    title: "DOM Bindings API"
+    description: "DOM binding utilities for Sairin"
+    path: /api/dom/
+    file: concepts/api-dom.md
+    locale: ""
+    version: ""
+    tags: 
+  - id: api-flow
+    type: api
+    title: "Flow API"
+    description: "Async flow control utilities"
+    path: /api/flow/
+    file: concepts/api-flow.md
+    locale: ""
+    version: ""
+    tags: 
+  - id: api
+    type: api
+    title: "API Reference"
+    description: "Complete API documentation for Sairin"
+    path: /api/
+    file: concepts/api.md
+    locale: ""
+    version: ""
+    tags: 
+  - id: api-kernel
+    type: api
+    title: "Kernel API"
+    description: "Core Sairin primitives"
+    path: /api/kernel/
+    file: concepts/api-kernel.md
+    locale: ""
+    version: ""
+    tags: 
+  - id: api-store
+    type: api
+    title: "Store API"
+    description: "Reactive data structures"
+    path: /api/store/
+    file: concepts/api-store.md
+    locale: ""
+    version: ""
+    tags: 
+  - id: getting-started-configuration
+    type: concept
+    title: Configuration
+    description: "Configure Sairin behavior"
+    path: /getting-started/configuration/
+    file: concepts/getting-started-configuration.md
+    locale: ""
+    version: ""
+    tags: 
+  - id: getting-started-quickstart
+    type: concept
+    title: "Quick Start"
+    description: "Get started with Sairin in minutes"
+    path: /getting-started/quickstart/
+    file: concepts/getting-started-quickstart.md
+    locale: ""
+    version: ""
+    tags: 
+  - id: guide-batching
+    type: concept
+    title: Batching
+    description: "Grouping updates efficiently"
+    path: /guide/batching/
+    file: concepts/guide-batching.md
+    locale: ""
+    version: ""
+    tags: 
+  - id: guide-derived
+    type: concept
+    title: Derived
+    description: "Computed values that auto-update"
+    path: /guide/derived/
+    file: concepts/guide-derived.md
+    locale: ""
+    version: ""
+    tags: 
+  - id: guide-effects
+    type: concept
+    title: Effects
+    description: "Running code when signals change"
+    path: /guide/effects/
+    file: concepts/guide-effects.md
+    locale: ""
+    version: ""
+    tags: 
+  - id: guide-locks
+    type: concept
+    title: Locks
+    description: "Preventing unauthorized writes"
+    path: /guide/locks/
+    file: concepts/guide-locks.md
+    locale: ""
+    version: ""
+    tags: 
+  - id: guide-path-system
+    type: concept
+    title: "Path System"
+    description: "Understanding paths, globs, and aliases"
+    path: /guide/path-system/
+    file: concepts/guide-path-system.md
+    locale: ""
+    version: ""
+    tags: 
+  - id: guide-signals
+    type: concept
+    title: Signals
+    description: "Creating and using signals"
+    path: /guide/signals/
+    file: concepts/guide-signals.md
+    locale: ""
+    version: ""
+    tags: 
+  - id: root
+    type: concept
+    title: Sairin
+    description: "Fine-grained reactive UI framework with a virtual filesystem model"
+    path: /
+    file: concepts/root.md
+    locale: ""
+    version: ""
+    tags: 

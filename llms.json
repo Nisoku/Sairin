@@ -1,0 +1,125 @@
+{
+  "title": "Sairin",
+  "description": "",
+  "pages": [
+    {
+      "title": "Async API",
+      "url": "https://nisoku.org/Sairin/api/async/",
+      "description": "Async patterns for Sairin",
+      "section": "API",
+      "priority": "medium"
+    },
+    {
+      "title": "Context API",
+      "url": "https://nisoku.org/Sairin/api/context/",
+      "description": "Context system for Sairin",
+      "section": "API",
+      "priority": "medium"
+    },
+    {
+      "title": "Debug API",
+      "url": "https://nisoku.org/Sairin/api/debug/",
+      "description": "Debugging and introspection for Sairin",
+      "section": "API",
+      "priority": "medium"
+    },
+    {
+      "title": "DOM Bindings API",
+      "url": "https://nisoku.org/Sairin/api/dom/",
+      "description": "DOM binding utilities for Sairin",
+      "section": "API",
+      "priority": "medium"
+    },
+    {
+      "title": "Flow API",
+      "url": "https://nisoku.org/Sairin/api/flow/",
+      "description": "Async flow control utilities",
+      "section": "API",
+      "priority": "medium"
+    },
+    {
+      "title": "API Reference",
+      "url": "https://nisoku.org/Sairin/api/",
+      "description": "Complete API documentation for Sairin",
+      "section": "API",
+      "priority": "medium"
+    },
+    {
+      "title": "Kernel API",
+      "url": "https://nisoku.org/Sairin/api/kernel/",
+      "description": "Core Sairin primitives",
+      "section": "API",
+      "priority": "medium"
+    },
+    {
+      "title": "Store API",
+      "url": "https://nisoku.org/Sairin/api/store/",
+      "description": "Reactive data structures",
+      "section": "API",
+      "priority": "medium"
+    },
+    {
+      "title": "Configuration",
+      "url": "https://nisoku.org/Sairin/getting-started/configuration/",
+      "description": "Configure Sairin behavior",
+      "section": "Getting Started",
+      "priority": "medium"
+    },
+    {
+      "title": "Quick Start",
+      "url": "https://nisoku.org/Sairin/getting-started/quickstart/",
+      "description": "Get started with Sairin in minutes",
+      "section": "Getting Started",
+      "priority": "medium"
+    },
+    {
+      "title": "Batching",
+      "url": "https://nisoku.org/Sairin/guide/batching/",
+      "description": "Grouping updates efficiently",
+      "section": "Guide",
+      "priority": "medium"
+    },
+    {
+      "title": "Derived",
+      "url": "https://nisoku.org/Sairin/guide/derived/",
+      "description": "Computed values that auto-update",
+      "section": "Guide",
+      "priority": "medium"
+    },
+    {
+      "title": "Effects",
+      "url": "https://nisoku.org/Sairin/guide/effects/",
+      "description": "Running code when signals change",
+      "section": "Guide",
+      "priority": "medium"
+    },
+    {
+      "title": "Locks",
+      "url": "https://nisoku.org/Sairin/guide/locks/",
+      "description": "Preventing unauthorized writes",
+      "section": "Guide",
+      "priority": "medium"
+    },
+    {
+      "title": "Path System",
+      "url": "https://nisoku.org/Sairin/guide/path-system/",
+      "description": "Understanding paths, globs, and aliases",
+      "section": "Guide",
+      "priority": "medium"
+    },
+    {
+      "title": "Signals",
+      "url": "https://nisoku.org/Sairin/guide/signals/",
+      "description": "Creating and using signals",
+      "section": "Guide",
+      "priority": "medium"
+    },
+    {
+      "title": "Sairin",
+      "url": "https://nisoku.org/Sairin/",
+      "description": "Fine-grained reactive UI framework with a virtual filesystem model",
+      "section": null,
+      "priority": "high"
+    }
+  ]
+}
