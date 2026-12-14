@@ -4,10 +4,10 @@ title: "Flow API"
 description: "Async flow control utilities"
 source: "https://nisoku.org/Sairin/api/flow/"
 path: /api/flow/
-updated: 2026-12-13
+updated: 2026-12-14
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-13T10:01:59.307Z"
+  generated_at: "2026-12-14T09:16:16.378Z"
 ---
 ---
 title: "Flow API"

@@ -4,10 +4,10 @@ title: "API Reference"
 description: "Complete API documentation for Sairin"
 source: "https://nisoku.org/Sairin/api/"
 path: /api/
-updated: 2026-12-13
+updated: 2026-12-14
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-13T10:01:59.307Z"
+  generated_at: "2026-12-14T09:16:16.378Z"
 ---
 ---
 title: "API Reference"
