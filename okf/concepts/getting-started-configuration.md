@@ -4,10 +4,10 @@ title: Configuration
 description: "Configure Sairin behavior"
 source: "https://nisoku.org/Sairin/getting-started/configuration/"
 path: /getting-started/configuration/
-updated: 2026-12-14
+updated: 2026-12-19
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-14T09:18:19.578Z"
+  generated_at: "2026-12-19T00:01:21.618Z"
 ---
 ---
 title: "Configuration"
