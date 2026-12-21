@@ -4,10 +4,10 @@ title: "Debug API"
 description: "Debugging and introspection for Sairin"
 source: "https://nisoku.org/Sairin/api/debug/"
 path: /api/debug/
-updated: 2026-12-19
+updated: 2026-12-21
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-19T00:01:21.617Z"
+  generated_at: "2026-12-21T20:07:56.842Z"
 ---
 ---
 title: "Debug API"

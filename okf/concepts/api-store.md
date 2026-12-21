@@ -4,10 +4,10 @@ title: "Store API"
 description: "Reactive data structures"
 source: "https://nisoku.org/Sairin/api/store/"
 path: /api/store/
-updated: 2026-12-19
+updated: 2026-12-21
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-19T00:01:21.618Z"
+  generated_at: "2026-12-21T20:07:56.842Z"
 ---
 ---
 title: "Store API"

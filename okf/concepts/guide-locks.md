@@ -4,10 +4,10 @@ title: Locks
 description: "Preventing unauthorized writes"
 source: "https://nisoku.org/Sairin/guide/locks/"
 path: /guide/locks/
-updated: 2026-12-19
+updated: 2026-12-21
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-19T00:01:21.618Z"
+  generated_at: "2026-12-21T20:07:56.842Z"
 ---
 ---
 title: "Locks"
