@@ -119,7 +119,7 @@ declare function isFlushing(): boolean;
 declare function hasPendingEffects(): boolean;
 declare function __resetBatchForTesting(): void;
 //#endregion
-//#region node_modules/@nisoku/satori/dist/core/types.d.ts
+//#region node_modules/@nisoku/satori/dist/satori.d.mts
 interface SatoriLogger {
   scope: string;
   event(message: string, options?: LogOptions): void;

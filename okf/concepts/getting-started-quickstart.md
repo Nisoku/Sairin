@@ -4,10 +4,10 @@ title: "Quick Start"
 description: "Get started with Sairin in minutes"
 source: "https://nisoku.org/Sairin/getting-started/quickstart/"
 path: /getting-started/quickstart/
-updated: 2026-12-21
+updated: 2026-12-23
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-21T20:07:56.842Z"
+  generated_at: "2026-12-23T22:02:36.028Z"
 ---
 ---
 title: "Quick Start"
