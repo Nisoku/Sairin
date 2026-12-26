@@ -4,10 +4,10 @@ title: "Kernel API"
 description: "Core Sairin primitives"
 source: "https://nisoku.org/Sairin/api/kernel/"
 path: /api/kernel/
-updated: 2026-12-23
+updated: 2026-12-26
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-23T22:02:36.028Z"
+  generated_at: "2026-12-26T18:45:59.448Z"
 ---
 ---
 title: "Kernel API"
