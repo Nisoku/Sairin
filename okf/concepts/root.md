@@ -4,10 +4,10 @@ title: Sairin
 description: "Fine-grained reactive UI framework with a virtual filesystem model"
 source: "https://nisoku.org/Sairin/"
 path: /
-updated: 2026-12-26
+updated: 2026-12-30
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-26T18:45:59.448Z"
+  generated_at: "2026-12-30T14:43:24.025Z"
 ---
 ---
 title: "Sairin"

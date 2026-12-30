@@ -4,10 +4,10 @@ title: Signals
 description: "Creating and using signals"
 source: "https://nisoku.org/Sairin/guide/signals/"
 path: /guide/signals/
-updated: 2026-12-26
+updated: 2026-12-30
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-26T18:45:59.448Z"
+  generated_at: "2026-12-30T14:43:24.025Z"
 ---
 ---
 title: "Signals"
