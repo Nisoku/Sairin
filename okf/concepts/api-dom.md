@@ -4,10 +4,10 @@ title: "DOM Bindings API"
 description: "DOM binding utilities for Sairin"
 source: "https://nisoku.org/Sairin/api/dom/"
 path: /api/dom/
-updated: 2026-12-30
+updated: 2026-12-31
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-30T14:43:24.024Z"
+  generated_at: "2026-12-31T14:29:28.915Z"
 ---
 ---
 title: "DOM Bindings API"

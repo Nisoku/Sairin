@@ -4,10 +4,10 @@ title: Derived
 description: "Computed values that auto-update"
 source: "https://nisoku.org/Sairin/guide/derived/"
 path: /guide/derived/
-updated: 2026-12-30
+updated: 2026-12-31
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-30T14:43:24.025Z"
+  generated_at: "2026-12-31T14:29:28.915Z"
 ---
 ---
 title: "Derived"
